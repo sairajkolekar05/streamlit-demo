@@ -1,0 +1,73 @@
+import stramlit as st
+import pandas as pd
+import time
+
+st.set_page_config(
+    page_title="Stremlit interactive demo"
+
+)
+
+
+
+
+st.header("text and headings")
+
+st.subheader("Stremlit function")
+
+st.write("this is created using **st.write().**")
+
+st.caption("this is created using st.caption().")
+
+st.markdown("** this is markdown text.**")
+
+st.divider{}
+
+st.header("Input widgets")
+
+name= st.text_input("Enter your name", placeholder="Type your name here...")
+
+message= st.text_area("Enter your feedback",placeholder="Type your name here...")
+
+
+gender=st.radio(
+    "Select gender"
+    ("male","female","other")
+)
+
+city=st.selectbox(
+    "Select city"
+    ["mumbai","pune","delhi","bangalore"]
+    
+)
+
+skills= st.multiselect(
+    "selet yout skills"
+     ["python","sql","excle","power bi","machine learning"]
+
+) 
+
+experience = st.slider(
+    "years of experience"
+    min_value=0,
+    max_value=20'
+    value=5,
+    step=4,
+)
+
+#checkbox
+
+is_student= st.checkbox("are you a student?)
+
+
+#date Input
+dob=st.date_input("select your date of birth")
+
+#time Input
+meeting_time=st.time_input(
+)
+
+
+
+
+
+
